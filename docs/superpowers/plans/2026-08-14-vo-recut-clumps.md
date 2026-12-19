@@ -1087,12 +1087,12 @@ Restart the Overview so the edited code is loaded (firing the registered action 
 it runs TERMINATES it; fire twice):
 
 ```bash
-echo "restart the Overview via mcp_stop_overview.lua then mcp_start_overview.lua"
+echo "restart the Overview via ajsfx_VOTest_Overview_Stop.lua then ajsfx_VOTest_Overview_Start.lua"
 ```
 
 Select items at project `1254.510` and `1255.105` on track 3, then drive the headless
-bridge (`vo_cmd.txt` + `mcp_vo_cmd.lua`) or press the button, and confirm with
-`mcp_clump_probe.lua`:
+bridge (`ajsfx_VOTest_Command_Send.lua`) or press the button, and confirm with
+`ajsfx_VOTest_Selected_Dump.lua`:
 
 - one item spanning source `1254.51–1258.28` becomes two;
 - named `DBP_Grumbar_Grumbar_MyLeash` and `DBP_Grumbar_Grumbar_IBreakOar`;
